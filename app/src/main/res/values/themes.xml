@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.FFOverlay" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#0E0E10</item>
+    </style>
+</resources>
